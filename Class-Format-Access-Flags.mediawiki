@@ -5,6 +5,10 @@
 = Android DEX Format =
 
 {|
+! Item
+! Amount
+! Cost
+|-
 |Orange||Apple||more
 |-
 |Bread||Pie||more
