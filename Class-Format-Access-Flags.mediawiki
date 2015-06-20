@@ -7,8 +7,9 @@
 ! Field
 ! Method
 ! Inner Class
+! Method Parameters
 |-
-| ACC_PUBLIC     || 0x0001 || Class || Field || Method           || Inner Class
+| ACC_PUBLIC     || 0x0001 || Class || Field || Method           || Inner Class || - 
 |-
 | ACC_PRIVATE    || 0x0002 || -     || Field || Method           || Inner Class
 |-
@@ -16,7 +17,7 @@
 |-
 | ACC_STATIC     || 0x0008 || -     || Field || Method           || Inner Class
 |-
-| ACC_FINAL      || 0x0010 || Class || Field || Method           || Inner Class
+| ACC_FINAL      || 0x0010 || Class || Field || Method           || Inner Class || M.P.
 |-
 | ACC_SUPER      || 0x0020 || Class || -     || ACC_<br />SYNCHRONIZED || -
 |-
@@ -32,10 +33,12 @@
 |-
 | ACC_STRICT     || 0x0800 || -     || -     || Method
 |-
-| ACC_SYNTHETIC  || 0x1000 || Class || Field || Method           || Inner Class
+| ACC_SYNTHETIC  || 0x1000 || Class || Field || Method           || Inner Class || M.P.
 |-
 | ACC_ANNOTATION || 0x2000 || Class || -     || -                || Inner Class
 |-
 | ACC_ENUM       || 0x4000 || Class || Field || -                || Inner Class
+|-
+| ACC_MANDATED   || 0x8000 || -     || -     || -                || --          || M.P.
 |}
 
