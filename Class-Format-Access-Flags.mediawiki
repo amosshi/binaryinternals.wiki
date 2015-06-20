@@ -6,16 +6,17 @@
 ! Class
 ! Field
 ! Method
+! Inner Class
 |-
-| ACC_PUBLIC     || 0x0001 || Class || Field || Method
+| ACC_PUBLIC     || 0x0001 || Class || Field || Method           || Inner Class
 |-
-| ACC_PRIVATE    || 0x0002 || -     || Field || Method
+| ACC_PRIVATE    || 0x0002 || -     || Field || Method           || Inner Class
 |-
-| ACC_PROTECTED  || 0x0004 || -     || Field || Method
+| ACC_PROTECTED  || 0x0004 || -     || Field || Method           || Inner Class
 |-
-| ACC_STATIC     || 0x0008 || -     || Field || Method
+| ACC_STATIC     || 0x0008 || -     || Field || Method           || Inner Class
 |-
-| ACC_FINAL      || 0x0010 || Class || Field || Method
+| ACC_FINAL      || 0x0010 || Class || Field || Method           || Inner Class
 |-
 | ACC_SUPER      || 0x0020 || Class || -     || ACC_SYNCHRONIZED
 |-
@@ -25,16 +26,16 @@
 |-
 | ACC_NATIVE     || 0x0100 || -     || -     || Method
 |-
-| ACC_INTERFACE  || 0x0200 || Class || -     || -
+| ACC_INTERFACE  || 0x0200 || Class || -     || -                || Inner Class
 |-
-| ACC_ABSTRACT   || 0x0400 || Class || -     || Method 
+| ACC_ABSTRACT   || 0x0400 || Class || -     || Method           || Inner Class
 |-
 | ACC_STRICT     || 0x0800 || -     || -     || Method
 |-
-| ACC_SYNTHETIC  || 0x1000 || Class || Field || Method
+| ACC_SYNTHETIC  || 0x1000 || Class || Field || Method           || Inner Class
 |-
-| ACC_ANNOTATION || 0x2000 || Class || -     || 
+| ACC_ANNOTATION || 0x2000 || Class || -     || -                || Inner Class
 |-
-| ACC_ENUM       || 0x4000 || Class || Field || 
+| ACC_ENUM       || 0x4000 || Class || Field || -                || Inner Class
 |}
 
