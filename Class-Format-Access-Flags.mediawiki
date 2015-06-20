@@ -1,0 +1,13 @@
+= Java Virtual Machine Spec =
+
+
+
+= Android DEX Format =
+
+{|
+|Orange||Apple||more
+|-
+|Bread||Pie||more
+|-
+|Butter||Ice<br/>cream||and<br/>more
+|}
