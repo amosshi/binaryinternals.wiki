@@ -1,17 +1,28 @@
 = Java Virtual Machine Spec =
 
+{|
+! Name
+! Value
+! Type Class
+|-
+| ACC_PUBLIC     || 0x0001 || Class
+|-
+| ACC_FINAL      || 0x0010 || Class
+|-
+| ACC_SUPER      || 0x0020 || Class
+|-
+| ACC_INTERFACE  || 0x0200 || Class
+|-
+| ACC_ABSTRACT   || 0x0400 || Class
+|-
+| ACC_SYNTHETIC  || 0x1000 || Class
+|-
+| ACC_ANNOTATION || 0x2000 || Class
+|-
+| ACC_ENUM       || 0x4000 || Class
+|}
+
 
 
 = Android DEX Format =
 
-{|
-! Item
-! Amount
-! Cost
-|-
-|Orange||Apple||more
-|-
-|Bread||Pie||more
-|-
-|Butter||Ice<br/>cream||and<br/>more
-|}
