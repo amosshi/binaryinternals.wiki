@@ -1,5 +1,6 @@
-Spec from Andriod
+Specification
 * [https://source.android.com/devices/tech/dalvik/dex-format.html]
+* [http://events.linuxfoundation.org/sites/events/files/slides/ABS2014.pdf]
 
 Architecture Diagram
 * [http://stackoverflow.com/questions/7541281/what-is-dalvik-and-dalvik-cache]
