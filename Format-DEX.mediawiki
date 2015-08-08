@@ -4,4 +4,4 @@ Specification
 
 Architecture Diagram
 * [http://stackoverflow.com/questions/7541281/what-is-dalvik-and-dalvik-cache]
-
+* [https://en.wikipedia.org/wiki/Android_Runtime]
