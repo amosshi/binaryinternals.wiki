@@ -1,0 +1,2 @@
+* [https://source.android.com/devices/tech/dalvik/dex-format.html] - Spec from Andriod
+* [http://stackoverflow.com/questions/7541281/what-is-dalvik-and-dalvik-cache] - Architecture Diagram
